@@ -25,7 +25,8 @@ export async function fetchRepos() {
     if (!res.ok) throw new Error(`GitHub API: ${res.status}`);
 
     const repos = (await res.json())
-      .filter((r) => !r.fork && !r.archived && r.name.toLowerCase() !== GITHUB_USER) // без форків і профільного README
+      // Ховаємо форки, архівні, порожні (size === 0) і профільний README-репозиторій
+      .filter((r) => !r.fork && !r.archived && r.size > 0 && r.name.toLowerCase() !== GITHUB_USER)
       .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))
       .map((r) => ({
         title: r.name.replace(/[-_]/g, ' '),
