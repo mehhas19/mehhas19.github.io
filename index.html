@@ -29,9 +29,9 @@
 
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="#top" aria-label="Mykhailo Fedysh — home">MF<span class="logo-dot">.</span></a>
+        <a class="logo" href="#top" aria-label="Mykhailo Fedysh — на початок" data-i18n-attr="aria-label:nav.home">MF<span class="logo-dot">.</span></a>
 
-        <nav id="site-nav" class="nav" aria-label="Main">
+        <nav id="site-nav" class="nav" aria-label="Головна навігація" data-i18n-attr="aria-label:nav.label">
           <ul class="nav-list">
             <li><a href="#about" data-i18n="nav.about">Про мене</a></li>
             <li><a href="#skills" data-i18n="nav.skills">Навички</a></li>
@@ -41,7 +41,12 @@
         </nav>
 
         <div class="header-actions">
-          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Змінити тему">
+          <div class="lang-switch" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:lang.switch">
+            <button type="button" data-lang="uk" aria-pressed="true" lang="uk">UK</button>
+            <button type="button" data-lang="pl" aria-pressed="false" lang="pl">PL</button>
+            <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+          </div>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Змінити тему (світла / темна)" data-i18n-attr="aria-label:theme.toggle">
             <!-- Сонце показуємо в темній темі, місяць — у світлій (див. CSS) -->
             <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4" />
@@ -52,7 +57,7 @@
             </svg>
           </button>
 
-          <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Меню">
+          <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Меню" data-i18n-attr="aria-label:nav.menu">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <path class="bar-top" d="M4 7h16" />
               <path class="bar-mid" d="M4 12h16" />
@@ -95,11 +100,11 @@
           <dl class="facts">
             <div class="fact">
               <dt data-i18n="about.location">Локація</dt>
-              <dd>Lublin, Polska</dd>
+              <dd data-i18n="about.locationValue">Люблін, Польща</dd>
             </div>
             <div class="fact">
               <dt data-i18n="about.studies">Навчання</dt>
-              <dd>Informatyka I stopień, WSPA</dd>
+              <dd data-i18n="about.studiesValue">Інформатика, I ступінь, WSPA</dd>
             </div>
             <div class="fact">
               <dt data-i18n="about.languages">Мови</dt>

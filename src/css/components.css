@@ -242,3 +242,31 @@
 @media (min-width: 64rem) {
   .skills-grid { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* ===== Перемикач мов ===== */
+.lang-switch {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.lang-switch button {
+  min-width: 2.25rem;
+  height: 2.5rem;
+  padding: 0 var(--space-2);
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.lang-switch button:hover { color: var(--accent); }
+.lang-switch button[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+/* Фокус всередині групи з overflow:hidden — малюємо його всередині кнопки */
+.lang-switch button:focus-visible { outline-offset: -3px; }

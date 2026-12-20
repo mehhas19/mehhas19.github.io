@@ -1,4 +1,4 @@
-// Точка входу: підключаємо стилі та (пізніше) модулі.
+// Точка входу: підключаємо стилі та модулі.
 import './css/variables.css';
 import './css/base.css';
 import './css/layout.css';
@@ -6,6 +6,8 @@ import './css/components.css';
 
 import { initTheme } from './js/theme.js';
 import { initMenu } from './js/menu.js';
+import { initI18n } from './js/i18n.js';
 
 initTheme();
 initMenu();
+initI18n();

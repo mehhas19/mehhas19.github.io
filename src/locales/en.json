@@ -1,0 +1,41 @@
+{
+  "meta.title": "Mykhailo Fedysh — portfolio",
+  "meta.description": "Portfolio of Mykhailo Fedysh, a Computer Science student at WSPA in Lublin: web technologies and the Internet of Things.",
+
+  "nav.skip": "Skip to content",
+  "nav.label": "Main navigation",
+  "nav.home": "Mykhailo Fedysh — back to top",
+  "nav.about": "About",
+  "nav.skills": "Skills",
+  "nav.projects": "Projects",
+  "nav.contact": "Contact",
+  "nav.menu": "Menu",
+  "theme.toggle": "Toggle theme (light / dark)",
+  "lang.switch": "Site language",
+
+  "common.newTab": " (opens in a new tab)",
+
+  "hero.eyebrow": "Web · IoT · Lublin",
+  "hero.lead": "A Computer Science student who combines web development with the Internet of Things: from browser interfaces to Arduino circuits.",
+  "hero.contact": "Contact",
+
+  "about.p1": "I'm Mykhailo, a first-cycle (bachelor's) Computer Science student at WSPA in Lublin, specialising in Web Technologies and the Internet of Things.",
+  "about.p2": "I'm originally from Ukraine and now live and study in Lublin.",
+  "about.p3": "I enjoy combining software with hardware: from pages built with HTML, CSS and JavaScript to Arduino circuits and 8051 assembly programs.",
+  "about.p4": "I also plan IT projects and write their documentation.",
+  "about.location": "Location",
+  "about.locationValue": "Lublin, Poland",
+  "about.studies": "Studies",
+  "about.studiesValue": "Computer Science, 1st cycle, WSPA",
+  "about.languages": "Languages",
+  "lang.uk": "Ukrainian",
+  "lang.pl": "Polish",
+  "lang.en": "English",
+  "level.native": "native",
+
+  "skills.lead": "Technologies and tools I have worked with during my studies and in my own projects.",
+  "skills.asm": "8051 Assembly",
+  "skills.tools": "Tools & practices",
+  "skills.planning": "IT project planning",
+  "skills.docs": "Documentation"
+}
