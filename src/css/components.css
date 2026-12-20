@@ -94,3 +94,90 @@
   .nav-list { flex-direction: row; gap: var(--space-6); }
   .nav-list a { padding: var(--space-2) 0; color: var(--text-muted); }
 }
+
+/* ===== Кнопки ===== */
+.btn {
+  display: inline-block;
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s var(--ease), background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.btn:hover { transform: translateY(-2px); }
+
+.btn-primary { background: var(--accent); color: var(--accent-contrast); }
+.btn-primary:hover { filter: brightness(1.1); }
+
+.btn-ghost { border-color: var(--border); color: var(--text); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ===== Hero ===== */
+.hero {
+  padding-block: var(--space-16);
+  /* Ледь помітне фіолетове сяйво — єдина «декорація» */
+  background: radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%);
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-bottom: var(--space-4);
+}
+
+.accent { color: var(--accent); }
+
+.hero-lead {
+  max-width: 38rem;
+  font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+  color: var(--text-muted);
+  margin-bottom: var(--space-8);
+}
+
+.hero-actions { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+
+@media (min-width: 48rem) {
+  .hero { padding-block: 8rem 6rem; }
+}
+
+/* ===== Про мене ===== */
+.about-grid {
+  display: grid;
+  gap: var(--space-12);
+}
+.about-grid p { color: var(--text-muted); max-width: 40rem; }
+.about-grid h2 { color: var(--text); }
+
+.facts {
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+}
+
+.fact {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4) var(--space-6);
+}
+.fact dt {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: var(--space-1);
+}
+.fact dd { margin: 0; font-weight: 500; }
+
+.lang-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
+.lang-list li { display: flex; justify-content: space-between; gap: var(--space-4); }
+.level { color: var(--accent); font-weight: 600; }
+
+@media (min-width: 48rem) {
+  .about-grid { grid-template-columns: 3fr 2fr; gap: var(--space-16); }
+}

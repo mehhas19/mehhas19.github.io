@@ -61,3 +61,13 @@ img, svg { max-width: 100%; display: block; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Текст лише для скрінрідерів */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

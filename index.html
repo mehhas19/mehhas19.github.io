@@ -64,11 +64,56 @@
     </header>
 
     <main id="main">
-      <section id="top" class="container">
-        <h1>Mykhailo Fedysh</h1>
-        <p>Hero з'явиться на кроці 3.</p>
+      <!-- ===== Hero ===== -->
+      <section id="top" class="hero">
+        <div class="container hero-inner">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Web · IoT · Lublin</p>
+          <h1>Mykhailo <span class="accent">Fedysh</span></h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Студент Informatyki, який поєднує веб-розробку з Інтернетом речей: від інтерфейсів у браузері до схем на Arduino.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/mehhas19" target="_blank" rel="noopener noreferrer">
+              GitHub<span class="visually-hidden" data-i18n="common.newTab"> (відкриється в новій вкладці)</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.contact">Контакт</a>
+          </div>
+        </div>
       </section>
-      <section id="about" class="container"><h2 data-i18n="nav.about">Про мене</h2></section>
+
+      <!-- ===== Про мене ===== -->
+      <section id="about">
+        <div class="container about-grid">
+          <div>
+            <h2 data-i18n="nav.about">Про мене</h2>
+            <p data-i18n="about.p1">Я Михайло, студент першого ступеня Informatyki у WSPA в Любліні, на спеціалізації «Technologie Webowe i Internet rzeczy».</p>
+            <p data-i18n="about.p2">Родом з України, зараз живу й навчаюся в Любліні.</p>
+            <p data-i18n="about.p3">Мені подобається поєднувати програмування з «залізом»: від сторінок на HTML, CSS та JavaScript до схем на Arduino й програм на асемблері 8051.</p>
+            <p data-i18n="about.p4">Також планую IT-проєкти та веду для них документацію.</p>
+          </div>
+
+          <dl class="facts">
+            <div class="fact">
+              <dt data-i18n="about.location">Локація</dt>
+              <dd>Lublin, Polska</dd>
+            </div>
+            <div class="fact">
+              <dt data-i18n="about.studies">Навчання</dt>
+              <dd>Informatyka I stopień, WSPA</dd>
+            </div>
+            <div class="fact">
+              <dt data-i18n="about.languages">Мови</dt>
+              <dd>
+                <ul class="lang-list">
+                  <li><span data-i18n="lang.uk">Українська</span> <span class="level" data-i18n="level.native">рідна</span></li>
+                  <li><span data-i18n="lang.pl">Польська</span> <span class="level">B2</span></li>
+                  <li><span data-i18n="lang.en">Англійська</span> <span class="level">A1</span></li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
       <section id="skills" class="container"><h2 data-i18n="nav.skills">Навички</h2></section>
       <section id="projects" class="container"><h2 data-i18n="nav.projects">Проєкти</h2></section>
       <section id="contact" class="container"><h2 data-i18n="nav.contact">Контакти</h2></section>
