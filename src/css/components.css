@@ -1,1 +1,96 @@
-/* Компоненти (кнопки, картки, теги) додаємо по мірі розділів */
+/* ===== Шапка ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4rem;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--text);
+  text-decoration: none;
+}
+.logo-dot { color: var(--accent); }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* Кнопка-іконка (тема, бургер) */
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* Сонце — у темній темі, місяць — у світлій */
+.icon-moon { display: none; }
+:root[data-theme='light'] .icon-sun { display: none; }
+:root[data-theme='light'] .icon-moon { display: block; }
+
+/* ===== Навігація: на телефоні — випадна панель під шапкою ===== */
+.nav {
+  position: absolute;
+  inset: 4rem 0 auto 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-4) var(--space-6);
+  display: none;
+}
+.nav.is-open { display: block; }
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-list a {
+  display: block;
+  padding: var(--space-3) 0;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-list a:hover { color: var(--accent); }
+
+/* Планшет і більше: звичайне горизонтальне меню, бургер ховаємо */
+@media (min-width: 48rem) {
+  .menu-btn { display: none; }
+
+  .nav {
+    position: static;
+    display: block;
+    padding: 0;
+    border: 0;
+    background: none;
+    margin-left: auto;
+    margin-right: var(--space-6);
+  }
+  .nav-list { flex-direction: row; gap: var(--space-6); }
+  .nav-list a { padding: var(--space-2) 0; color: var(--text-muted); }
+}
