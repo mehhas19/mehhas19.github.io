@@ -1,7 +1,6 @@
 {
   "meta.title": "Mykhailo Fedysh — portfolio",
   "meta.description": "Portfolio Mykhailo Fedysha — studenta informatyki w WSPA w Lublinie: technologie webowe i Internet rzeczy.",
-
   "nav.skip": "Przejdź do treści",
   "nav.label": "Nawigacja główna",
   "nav.home": "Mykhailo Fedysh — na początek",
@@ -12,13 +11,10 @@
   "nav.menu": "Menu",
   "theme.toggle": "Zmień motyw (jasny / ciemny)",
   "lang.switch": "Język strony",
-
   "common.newTab": " (otworzy się w nowej karcie)",
-
   "hero.eyebrow": "Web · IoT · Lublin",
   "hero.lead": "Student informatyki, który łączy tworzenie stron internetowych z Internetem rzeczy: od interfejsów w przeglądarce po układy na Arduino.",
   "hero.contact": "Kontakt",
-
   "about.p1": "Nazywam się Mykhailo i jestem studentem informatyki I stopnia w WSPA w Lublinie, na specjalności „Technologie Webowe i Internet rzeczy”.",
   "about.p2": "Pochodzę z Ukrainy, obecnie mieszkam i studiuję w Lublinie.",
   "about.p3": "Lubię łączyć programowanie ze sprzętem: od stron w HTML, CSS i JavaScript po układy na Arduino i programy w asemblerze 8051.",
@@ -32,10 +28,19 @@
   "lang.pl": "Polski",
   "lang.en": "Angielski",
   "level.native": "ojczysty",
-
   "skills.lead": "Technologie i narzędzia, z którymi pracowałem na studiach i we własnych projektach.",
   "skills.asm": "Asembler 8051",
   "skills.tools": "Narzędzia i praktyki",
   "skills.planning": "Planowanie projektów IT",
-  "skills.docs": "Dokumentacja"
+  "skills.docs": "Dokumentacja",
+  "projects.lead": "Projekty ze studiów i repozytoria z GitHuba, od najnowszych.",
+  "projects.loading": "Ładuję projekty…",
+  "projects.error": "Nie udało się pobrać repozytoriów z GitHuba — pokazano zapisaną listę.",
+  "projects.empty": "Na razie nic tu nie ma.",
+  "projects.noDescription": "Brak opisu.",
+  "projects.source": "Kod na GitHubie",
+  "projects.view": "Zobacz",
+  "projects.demo": "Demo",
+  "projects.updated": "Aktualizacja:",
+  "projects.all": "Wszystkie repozytoria na GitHubie →"
 }

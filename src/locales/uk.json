@@ -1,7 +1,6 @@
 {
   "meta.title": "Mykhailo Fedysh — портфоліо",
   "meta.description": "Портфоліо Mykhailo Fedysh — студента Informatyki у WSPA в Любліні: веб-технології та Інтернет речей.",
-
   "nav.skip": "Перейти до змісту",
   "nav.label": "Головна навігація",
   "nav.home": "Mykhailo Fedysh — на початок",
@@ -12,13 +11,10 @@
   "nav.menu": "Меню",
   "theme.toggle": "Змінити тему (світла / темна)",
   "lang.switch": "Мова сайту",
-
   "common.newTab": " (відкриється в новій вкладці)",
-
   "hero.eyebrow": "Web · IoT · Lublin",
   "hero.lead": "Студент Informatyki, який поєднує веб-розробку з Інтернетом речей: від інтерфейсів у браузері до схем на Arduino.",
   "hero.contact": "Контакт",
-
   "about.p1": "Я Михайло, студент першого ступеня Informatyki у WSPA в Любліні, на спеціалізації «Technologie Webowe i Internet rzeczy».",
   "about.p2": "Родом з України, зараз живу й навчаюся в Любліні.",
   "about.p3": "Мені подобається поєднувати програмування з «залізом»: від сторінок на HTML, CSS та JavaScript до схем на Arduino й програм на асемблері 8051.",
@@ -32,10 +28,19 @@
   "lang.pl": "Польська",
   "lang.en": "Англійська",
   "level.native": "рідна",
-
   "skills.lead": "Технології та інструменти, з якими я працював на навчанні й у власних проєктах.",
   "skills.asm": "Асемблер 8051",
   "skills.tools": "Інструменти та практики",
   "skills.planning": "Планування IT-проєктів",
-  "skills.docs": "Документація"
+  "skills.docs": "Документація",
+  "projects.lead": "Навчальні проєкти та репозиторії з GitHub, від найсвіжіших.",
+  "projects.loading": "Завантажую проєкти…",
+  "projects.error": "Не вдалося завантажити репозиторії з GitHub — показано збережений список.",
+  "projects.empty": "Поки що тут порожньо.",
+  "projects.noDescription": "Опис ще не додано.",
+  "projects.source": "Код на GitHub",
+  "projects.view": "Переглянути",
+  "projects.demo": "Демо",
+  "projects.updated": "Оновлено",
+  "projects.all": "Усі репозиторії на GitHub →"
 }

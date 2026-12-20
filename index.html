@@ -168,7 +168,23 @@
           </div>
         </div>
       </section>
-      <section id="projects" class="container"><h2 data-i18n="nav.projects">Проєкти</h2></section>
+      <!-- ===== Проєкти (картки малює src/js/projects.js) ===== -->
+      <section id="projects">
+        <div class="container">
+          <h2 data-i18n="nav.projects">Проєкти</h2>
+          <p class="section-lead" data-i18n="projects.lead">Навчальні проєкти та репозиторії з GitHub, від найсвіжіших.</p>
+
+          <p id="projects-status" class="projects-status" role="status"></p>
+          <div id="projects-list" class="projects-grid"></div>
+
+          <p class="projects-more">
+            <a href="https://github.com/mehhas19?tab=repositories" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="projects.all">Усі репозиторії на GitHub</span>
+              <span class="visually-hidden" data-i18n="common.newTab"> (відкриється в новій вкладці)</span>
+            </a>
+          </p>
+        </div>
+      </section>
       <section id="contact" class="container"><h2 data-i18n="nav.contact">Контакти</h2></section>
     </main>
     <script type="module" src="/src/main.js"></script>

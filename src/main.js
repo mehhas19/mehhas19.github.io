@@ -7,7 +7,9 @@ import './css/components.css';
 import { initTheme } from './js/theme.js';
 import { initMenu } from './js/menu.js';
 import { initI18n } from './js/i18n.js';
+import { initProjects } from './js/projects.js';
 
 initTheme();
 initMenu();
 initI18n();
+initProjects();

@@ -1,7 +1,6 @@
 {
   "meta.title": "Mykhailo Fedysh — portfolio",
   "meta.description": "Portfolio of Mykhailo Fedysh, a Computer Science student at WSPA in Lublin: web technologies and the Internet of Things.",
-
   "nav.skip": "Skip to content",
   "nav.label": "Main navigation",
   "nav.home": "Mykhailo Fedysh — back to top",
@@ -12,13 +11,10 @@
   "nav.menu": "Menu",
   "theme.toggle": "Toggle theme (light / dark)",
   "lang.switch": "Site language",
-
   "common.newTab": " (opens in a new tab)",
-
   "hero.eyebrow": "Web · IoT · Lublin",
   "hero.lead": "A Computer Science student who combines web development with the Internet of Things: from browser interfaces to Arduino circuits.",
   "hero.contact": "Contact",
-
   "about.p1": "I'm Mykhailo, a first-cycle (bachelor's) Computer Science student at WSPA in Lublin, specialising in Web Technologies and the Internet of Things.",
   "about.p2": "I'm originally from Ukraine and now live and study in Lublin.",
   "about.p3": "I enjoy combining software with hardware: from pages built with HTML, CSS and JavaScript to Arduino circuits and 8051 assembly programs.",
@@ -32,10 +28,19 @@
   "lang.pl": "Polish",
   "lang.en": "English",
   "level.native": "native",
-
   "skills.lead": "Technologies and tools I have worked with during my studies and in my own projects.",
   "skills.asm": "8051 Assembly",
   "skills.tools": "Tools & practices",
   "skills.planning": "IT project planning",
-  "skills.docs": "Documentation"
+  "skills.docs": "Documentation",
+  "projects.lead": "Study projects and GitHub repositories, most recent first.",
+  "projects.loading": "Loading projects…",
+  "projects.error": "Couldn't load repositories from GitHub — showing the saved list.",
+  "projects.empty": "Nothing here yet.",
+  "projects.noDescription": "No description yet.",
+  "projects.source": "Code on GitHub",
+  "projects.view": "View",
+  "projects.demo": "Demo",
+  "projects.updated": "Updated",
+  "projects.all": "All repositories on GitHub →"
 }
