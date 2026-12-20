@@ -10,21 +10,12 @@
       "pl": "Model inteligentnego przejścia dla pieszych na Arduino: sygnalizacja reaguje na pieszego i steruje światłami dla samochodów oraz ludzi. Zbudowany i przetestowany w symulatorze Tinkercad.",
       "en": "A smart pedestrian crossing model on Arduino: the traffic light reacts to a pedestrian and controls signals for cars and people. Built and tested in the Tinkercad simulator."
     },
-    "tags": ["Arduino", "C++", "Tinkercad", "IoT"],
-    "link": null
-  },
-  {
-    "title": {
-      "uk": "Програми на асемблері 8051",
-      "pl": "Programy w asemblerze 8051",
-      "en": "8051 assembly programs"
-    },
-    "description": {
-      "uk": "Навчальні програми для мікроконтролера 8051: робота з портами, світлодіодами та дисплеєм у симуляторі EdSim51.",
-      "pl": "Programy na mikrokontroler 8051: obsługa portów, diod LED i wyświetlacza w symulatorze EdSim51.",
-      "en": "Programs for the 8051 microcontroller: working with ports, LEDs and a display in the EdSim51 simulator."
-    },
-    "tags": ["Assembly", "8051", "EdSim51"],
+    "tags": [
+      "Arduino",
+      "C++",
+      "Tinkercad",
+      "IoT"
+    ],
     "link": null
   }
 ]
