@@ -320,3 +320,90 @@
 @media (min-width: 64rem) {
   .projects-grid { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* ===== Контакти ===== */
+.contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+
+.contact-item {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-2);
+}
+
+.contact-card {
+  flex: 1;
+  min-width: 0; /* дозволяє довгому email переноситися, а не ламати сітку */
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s var(--ease);
+}
+.contact-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+.contact-icon { flex-shrink: 0; color: var(--accent); }
+.contact-text { display: grid; min-width: 0; }
+.contact-label { font-size: 0.8rem; color: var(--text-muted); }
+.contact-value { font-weight: 600; overflow-wrap: break-word; }
+
+.copy-btn {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  flex-shrink: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+.copy-status { min-height: 1.65em; margin: var(--space-4) 0 0; color: var(--accent); font-weight: 600; }
+
+@media (min-width: 48rem) {
+  .contact-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== Футер ===== */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-block: var(--space-8);
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+.footer-inner p { margin: 0; }
+
+/* ===== Анімація появи при скролі (див. src/js/reveal.js) ===== */
+.reveal-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(1.25rem);
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+.reveal-ready [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}

@@ -41,5 +41,11 @@
   "projects.view": "Zobacz",
   "projects.demo": "Demo",
   "projects.updated": "Aktualizacja:",
-  "projects.all": "Wszystkie repozytoria na GitHubie →"
+  "projects.all": "Wszystkie repozytoria na GitHubie →",
+  "contact.lead": "Szukam praktyk i ciekawych projektów. Napisz do mnie — odpowiem jak najszybciej.",
+  "contact.copied": "Skopiowano adres e-mail!",
+  "contact.copyFail": "Nie udało się skopiować — zaznacz adres ręcznie.",
+  "footer.built": "Zrobione w Vite i czystym JavaScripcie",
+  "footer.top": "Do góry ↑",
+  "contact.copyLabel": "Kopiuj adres e-mail"
 }
