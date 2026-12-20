@@ -99,8 +99,10 @@ function createCard({ title, description, tags = [], link, linkText, homepage, u
   }
 
   const links = el('div', 'project-links');
-  if (homepage) links.append(externalLink(homepage, t('projects.demo')));
-  if (link) links.append(externalLink(link, linkText));
+  // Назва проєкту схована для скрінрідерів, щоб посилання не були однаковими:
+  // «Код на GitHub: vibe tap counter» замість кількох «Код на GitHub»
+  if (homepage) links.append(externalLink(homepage, t('projects.demo'), title));
+  if (link) links.append(externalLink(link, linkText, title));
   if (links.childElementCount) footer.append(links);
 
   // Футер (дата + посилання) додаємо лише тоді, коли в ньому щось є
@@ -108,8 +110,9 @@ function createCard({ title, description, tags = [], link, linkText, homepage, u
   return card;
 }
 
-function externalLink(href, text) {
+function externalLink(href, text, context) {
   const a = el('a', 'project-link', text);
+  if (context) a.append(el('span', 'visually-hidden', `: ${context}`));
   a.href = href;
   a.target = '_blank';
   a.rel = 'noopener noreferrer';

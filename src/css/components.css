@@ -116,8 +116,9 @@
 /* ===== Hero ===== */
 .hero {
   padding-block: var(--space-16);
-  /* Ледь помітне фіолетове сяйво — єдина «декорація» */
-  background: radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%);
+  /* Ледь помітне фіолетове сяйво — єдина «декорація».
+     Не більше 14%: інакше акцентний текст на ньому падає нижче WCAG AA */
+  background: radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%);
 }
 
 .eyebrow {
