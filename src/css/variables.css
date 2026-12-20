@@ -1,0 +1,49 @@
+/* ==========================================================
+   Змінні дизайну. Кольори, відступи, шрифти — тільки тут.
+   Щоб змінити акцентний колір, правимо --accent у двох темах.
+   ========================================================== */
+:root {
+  /* Типографіка */
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+
+  /* Відступи (шкала 4px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Радіуси, ширина контейнера, анімації */
+  --radius: 0.75rem;
+  --container: 70rem;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 0.5s;
+}
+
+/* Темна тема (за замовчуванням) */
+:root,
+:root[data-theme='dark'] {
+  --bg: #0b1020;          /* глибокий темно-синій */
+  --surface: #131a30;     /* картки */
+  --border: #26304d;
+  --text: #e8eaf3;
+  --text-muted: #a3aac2;  /* сірий, контраст > 7:1 на --bg */
+  --accent: #9b87ff;      /* фіолетовий */
+  --accent-contrast: #0b1020; /* текст на акцентній кнопці */
+}
+
+/* Світла тема */
+:root[data-theme='light'] {
+  --bg: #fafaf8;
+  --surface: #ffffff;
+  --border: #dcdce6;
+  --text: #14172b;
+  --text-muted: #4b5168;
+  --accent: #5b3df5;      /* темніший фіолетовий для контрасту AA */
+  --accent-contrast: #ffffff;
+}

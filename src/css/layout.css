@@ -1,0 +1,11 @@
+/* Розкладка: контейнер і секції (mobile-first) */
+.container {
+  width: min(100% - 2 * var(--space-6), var(--container));
+  margin-inline: auto;
+}
+
+section { padding-block: var(--space-16); }
+
+@media (min-width: 48rem) {
+  section { padding-block: var(--space-24); }
+}
