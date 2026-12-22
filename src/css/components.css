@@ -117,8 +117,8 @@
 .hero {
   padding-block: var(--space-16);
   /* Ледь помітне фіолетове сяйво — єдина «декорація».
-     Не більше 14%: інакше акцентний текст на ньому падає нижче WCAG AA */
-  background: radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%);
+     Силу задає --glow у variables.css, окремо для кожної теми */
+  background: radial-gradient(60rem 30rem at 85% -10%, color-mix(in srgb, var(--accent) var(--glow), transparent), transparent 70%);
 }
 
 .eyebrow {
@@ -161,7 +161,8 @@
 }
 
 .fact {
-  background: var(--surface);
+  background: var(--card);
+  box-shadow: var(--shadow);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: var(--space-4) var(--space-6);
@@ -184,9 +185,13 @@
 }
 
 /* ===== Спільне для секцій ===== */
+/* Темний блок: кольори для .ink задано у variables.css. color треба повторити,
+   бо успадкований від body вже обчислено зі світлої теми */
+.ink { background: var(--bg); color: var(--text); }
+
 /* Альтернативний фон, щоб візуально розділяти секції */
 .section-alt {
-  background: var(--surface);
+  background: var(--section-alt);
   border-block: 1px solid var(--border);
 }
 .section-lead {
@@ -221,7 +226,8 @@
 }
 
 .skill-card {
-  background: var(--bg);
+  background: var(--card-alt);
+  box-shadow: var(--shadow);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: var(--space-6);
@@ -279,7 +285,8 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
-  background: var(--surface);
+  background: var(--card);
+  box-shadow: var(--shadow);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: var(--space-6);
@@ -347,7 +354,7 @@
   align-items: center;
   gap: var(--space-4);
   padding: var(--space-4);
-  background: var(--bg);
+  background: var(--card-alt);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   color: var(--text);
@@ -420,7 +427,8 @@
   display: grid;
   gap: var(--space-6);
   padding: var(--space-6);
-  background: var(--bg);
+  background: var(--card);
+  box-shadow: var(--shadow);
   border: 1px solid var(--border);
   border-radius: var(--radius);
 }
