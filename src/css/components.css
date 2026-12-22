@@ -240,9 +240,6 @@
 @media (min-width: 48rem) {
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
 }
-@media (min-width: 64rem) {
-  .skills-grid { grid-template-columns: repeat(3, 1fr); }
-}
 
 /* ===== Перемикач мов ===== */
 .lang-switch {

@@ -7,6 +7,20 @@
     <meta name="description" content="Portfolio of Mykhailo Fedysh — web technologies and IoT student in Lublin." />
     <meta name="color-scheme" content="dark light" />
 
+    <!-- Іконка вкладки -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Прев'ю посилання в LinkedIn, Telegram тощо. Адреси повні, бо боти не розуміють відносних -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mehhas19.github.io/" />
+    <meta property="og:title" content="Mykhailo Fedysh — Portfolio" />
+    <meta property="og:description" content="Web technologies and IoT student in Lublin." />
+    <meta property="og:image" content="https://mehhas19.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <!-- Шрифти: Inter (текст) + Space Grotesk (заголовки) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -152,6 +166,19 @@
 
             <article class="skill-card">
               <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 3v18h18M8 17v-5M13 17V7M18 17v-8" />
+              </svg>
+              <h3 data-i18n="skills.data">Аналіз даних</h3>
+              <ul class="tags">
+                <li class="tag">Python</li>
+                <li class="tag">SQL</li>
+                <li class="tag">DuckDB</li>
+                <li class="tag">Polars</li>
+              </ul>
+            </article>
+
+            <article class="skill-card">
+              <svg class="skill-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z" />
               </svg>
               <h3 data-i18n="skills.tools">Інструменти та практики</h3>
@@ -187,7 +214,7 @@
       <section id="contact" class="section-alt">
         <div class="container">
           <h2 data-reveal data-i18n="nav.contact">Контакти</h2>
-          <p class="section-lead" data-reveal data-i18n="contact.lead">Шукаю практику та цікаві проєкти. Напиши мені — відповім якнайшвидше.</p>
+          <p class="section-lead" data-reveal data-i18n="contact.lead">Маєш запитання чи ідею? Напиши мені.</p>
 
           <ul class="contact-list" data-reveal>
             <li class="contact-item">

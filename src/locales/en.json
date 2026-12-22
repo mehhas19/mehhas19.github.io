@@ -42,10 +42,11 @@
   "projects.demo": "Demo",
   "projects.updated": "Updated",
   "projects.all": "All repositories on GitHub →",
-  "contact.lead": "I'm looking for an internship and interesting projects. Drop me a message — I'll reply as soon as I can.",
+  "contact.lead": "Have a question or an idea? Drop me a message.",
   "contact.copied": "Email copied!",
   "contact.copyFail": "Couldn't copy — please select the address manually.",
   "footer.built": "Built with Vite and vanilla JavaScript",
   "footer.top": "Back to top ↑",
-  "contact.copyLabel": "Copy email"
+  "contact.copyLabel": "Copy email",
+  "skills.data": "Data analysis"
 }

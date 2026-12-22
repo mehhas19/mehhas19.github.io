@@ -6,13 +6,12 @@
       "en": "Smart pedestrian crossing"
     },
     "description": {
-      "uk": "Модель розумного пішохідного переходу на Arduino: світлофор реагує на пішохода й керує сигналами для авто та людей. Зібрано й протестовано в симуляторі Tinkercad.",
-      "pl": "Model inteligentnego przejścia dla pieszych na Arduino: sygnalizacja reaguje na pieszego i steruje światłami dla samochodów oraz ludzi. Zbudowany i przetestowany w symulatorze Tinkercad.",
-      "en": "A smart pedestrian crossing model on Arduino: the traffic light reacts to a pedestrian and controls signals for cars and people. Built and tested in the Tinkercad simulator."
+      "uk": "Модель розумного пішохідного переходу на Arduino, зроблена в симуляторі Tinkercad.",
+      "pl": "Model inteligentnego przejścia dla pieszych na Arduino, wykonany w symulatorze Tinkercad.",
+      "en": "A model of a smart pedestrian crossing on Arduino, made in the Tinkercad simulator."
     },
     "tags": [
       "Arduino",
-      "C++",
       "Tinkercad",
       "IoT"
     ],

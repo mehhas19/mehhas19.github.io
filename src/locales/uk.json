@@ -42,10 +42,11 @@
   "projects.demo": "Демо",
   "projects.updated": "Оновлено",
   "projects.all": "Усі репозиторії на GitHub →",
-  "contact.lead": "Шукаю практику та цікаві проєкти. Напиши мені — відповім якнайшвидше.",
+  "contact.lead": "Маєш запитання чи ідею? Напиши мені.",
   "contact.copied": "Email скопійовано!",
   "contact.copyFail": "Не вдалося скопіювати — виділи адресу вручну.",
   "footer.built": "Зроблено на Vite і чистому JavaScript",
   "footer.top": "Нагору ↑",
-  "contact.copyLabel": "Копіювати email"
+  "contact.copyLabel": "Копіювати email",
+  "skills.data": "Аналіз даних"
 }
