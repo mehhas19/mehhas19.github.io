@@ -210,54 +210,8 @@
           </p>
         </div>
       </section>
-      <!-- ===== Демо: перехід (логіка в src/js/crossing.js) ===== -->
-      <section id="demo" class="section-alt">
-        <div class="container">
-          <h2 data-reveal data-i18n="demo.title">Спробуй: розумний перехід</h2>
-          <p class="section-lead" data-reveal data-i18n="demo.lead">Натисни кнопку пішохода й подивись, як світлофор зупиняє авто. Це симуляція на JavaScript за мотивами мого проєкту на Arduino.</p>
-
-          <div id="crossing" class="crossing" data-phase="idle" data-reveal>
-            <!-- Сцена декоративна: те саме словами повідомляє рядок стану -->
-            <svg class="crossing-scene" viewBox="0 0 360 260" aria-hidden="true">
-              <rect class="road" y="70" width="360" height="120" />
-              <path class="road-line" d="M0 130h150M240 130h120" />
-              <path class="road-stop" d="M160 134v52" />
-              <g class="road-zebra"><rect x="172" y="77" width="56" height="10" /><rect x="172" y="95" width="56" height="10" /><rect x="172" y="113" width="56" height="10" /><rect x="172" y="131" width="56" height="10" /><rect x="172" y="149" width="56" height="10" /><rect x="172" y="167" width="56" height="10" /></g>
-
-              <g class="car">
-                <rect class="car-body" x="0" y="146" width="60" height="28" rx="8" />
-                <rect class="car-glass" x="34" y="150" width="12" height="20" rx="3" />
-              </g>
-
-              <g class="signal-car">
-                <rect class="signal-box" x="118" y="6" width="28" height="60" rx="6" />
-                <circle class="lamp lamp-red" cx="132" cy="18" r="7" />
-                <circle class="lamp lamp-yellow" cx="132" cy="36" r="7" />
-                <circle class="lamp lamp-green" cx="132" cy="54" r="7" />
-              </g>
-              <g class="signal-ped">
-                <rect class="signal-box" x="244" y="200" width="28" height="42" rx="6" />
-                <circle class="lamp lamp-red" cx="258" cy="212" r="7" />
-                <circle class="lamp lamp-green" cx="258" cy="230" r="7" />
-              </g>
-
-              <g class="walker">
-                <circle cx="200" cy="208" r="7" />
-                <path d="M191 236v-10a9 9 0 0 1 18 0v10z" />
-              </g>
-            </svg>
-
-            <div class="crossing-panel">
-              <p id="crossing-status" class="crossing-status" role="status"></p>
-              <p id="crossing-countdown" class="crossing-countdown" aria-hidden="true"></p>
-              <button id="crossing-btn" class="btn btn-primary" type="button" aria-disabled="false" data-i18n="demo.button">Хочу перейти</button>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- ===== Контакти ===== -->
-      <section id="contact">
+      <section id="contact" class="section-alt">
         <div class="container">
           <h2 data-reveal data-i18n="nav.contact">Контакти</h2>
           <p class="section-lead" data-reveal data-i18n="contact.lead">Маєш запитання чи ідею? Напиши мені.</p>

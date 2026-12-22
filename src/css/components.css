@@ -307,6 +307,12 @@
 .project-link { font-weight: 600; text-decoration: none; }
 .project-link:hover { text-decoration: underline; }
 
+/* Уся картка працює як посилання */
+.project-card.is-clickable { position: relative; }
+.is-clickable .project-link::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius); }
+.is-clickable .project-link:focus-visible { outline: none; }
+.is-clickable .project-link:focus-visible::after { outline: 3px solid var(--accent); outline-offset: 3px; }
+
 .projects-status { color: var(--text-muted); margin: 0; }
 .projects-status:not(:empty) { margin-bottom: var(--space-6); }
 .projects-more { margin: var(--space-8) 0 0; }
@@ -405,6 +411,9 @@
   opacity: 1;
   transform: none;
 }
+
+/* ===== Сторінка crossing/ ===== */
+.page-title { font-size: clamp(2rem, 5vw, 3rem); }
 
 /* ===== Демо: перехід. Вигляд повністю визначає data-phase (див. src/js/crossing.js) ===== */
 .crossing {

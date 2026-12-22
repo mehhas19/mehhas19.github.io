@@ -55,8 +55,10 @@ export function setLang(lang) {
     });
   });
 
-  document.title = t('meta.title');
-  document.querySelector('meta[name="description"]')?.setAttribute('content', t('meta.description'));
+  // Кожна сторінка може мати власні title/description: <html data-meta="demo.meta">
+  const meta = document.documentElement.dataset.meta ?? 'meta';
+  document.title = t(`${meta}.title`);
+  document.querySelector('meta[name="description"]')?.setAttribute('content', t(`${meta}.description`));
 
   // Підсвічуємо активну кнопку мови
   document.querySelectorAll('[data-lang]').forEach((btn) => {

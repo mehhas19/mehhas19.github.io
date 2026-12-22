@@ -1,0 +1,113 @@
+<!doctype html>
+<!-- data-meta: з яких ключів перекладу i18n.js бере title і description цієї сторінки -->
+<html lang="uk" data-meta="demo.meta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart crossing — Mykhailo Fedysh</title>
+    <meta name="description" content="Interactive smart pedestrian crossing simulation in JavaScript." />
+    <meta name="color-scheme" content="dark light" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mehhas19.github.io/crossing/" />
+    <meta property="og:title" content="Smart crossing — Mykhailo Fedysh" />
+    <meta property="og:description" content="Interactive smart pedestrian crossing simulation in JavaScript." />
+    <meta property="og:image" content="https://mehhas19.github.io/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Шрифти: Inter (текст) + Space Grotesk (заголовки) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Ставимо збережену тему ДО завантаження CSS, щоб не було «блимання» -->
+    <script>
+      (function () {
+        var saved = localStorage.getItem('theme');
+        var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved || (dark ? 'dark' : 'light');
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="nav.skip">Перейти до змісту</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="../" aria-label="Mykhailo Fedysh — на головну" data-i18n-attr="aria-label:demo.home">MF<span class="logo-dot">.</span></a>
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Мова сайту" data-i18n-attr="aria-label:lang.switch">
+            <button type="button" data-lang="uk" aria-pressed="true" lang="uk">UK</button>
+            <button type="button" data-lang="pl" aria-pressed="false" lang="pl">PL</button>
+            <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+          </div>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Змінити тему (світла / темна)" data-i18n-attr="aria-label:theme.toggle">
+            <!-- Сонце показуємо в темній темі, місяць — у світлій (див. CSS) -->
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            </svg>
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section>
+        <div class="container">
+          <p><a href="../" data-i18n="demo.back">← На головну</a></p>
+          <h1 class="page-title" data-i18n="demo.title">Спробуй: розумний перехід</h1>
+          <p class="section-lead" data-i18n="demo.lead">Натисни кнопку пішохода й подивись, як світлофор зупиняє авто. Це симуляція на JavaScript за мотивами мого проєкту на Arduino.</p>
+
+          <div id="crossing" class="crossing" data-phase="idle">
+            <!-- Сцена декоративна: те саме словами повідомляє рядок стану -->
+            <svg class="crossing-scene" viewBox="0 0 360 260" aria-hidden="true">
+              <rect class="road" y="70" width="360" height="120" />
+              <path class="road-line" d="M0 130h150M240 130h120" />
+              <path class="road-stop" d="M160 134v52" />
+              <g class="road-zebra"><rect x="172" y="77" width="56" height="10" /><rect x="172" y="95" width="56" height="10" /><rect x="172" y="113" width="56" height="10" /><rect x="172" y="131" width="56" height="10" /><rect x="172" y="149" width="56" height="10" /><rect x="172" y="167" width="56" height="10" /></g>
+
+              <g class="car">
+                <rect class="car-body" x="0" y="146" width="60" height="28" rx="8" />
+                <rect class="car-glass" x="34" y="150" width="12" height="20" rx="3" />
+              </g>
+
+              <g class="signal-car">
+                <rect class="signal-box" x="118" y="6" width="28" height="60" rx="6" />
+                <circle class="lamp lamp-red" cx="132" cy="18" r="7" />
+                <circle class="lamp lamp-yellow" cx="132" cy="36" r="7" />
+                <circle class="lamp lamp-green" cx="132" cy="54" r="7" />
+              </g>
+              <g class="signal-ped">
+                <rect class="signal-box" x="244" y="200" width="28" height="42" rx="6" />
+                <circle class="lamp lamp-red" cx="258" cy="212" r="7" />
+                <circle class="lamp lamp-green" cx="258" cy="230" r="7" />
+              </g>
+
+              <g class="walker">
+                <circle cx="200" cy="208" r="7" />
+                <path d="M191 236v-10a9 9 0 0 1 18 0v10z" />
+              </g>
+            </svg>
+
+            <div class="crossing-panel">
+              <p id="crossing-status" class="crossing-status" role="status"></p>
+              <p id="crossing-countdown" class="crossing-countdown" aria-hidden="true"></p>
+              <button id="crossing-btn" class="btn btn-primary" type="button" aria-disabled="false" data-i18n="demo.button">Хочу перейти</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/crossing-page.js"></script>
+  </body>
+</html>

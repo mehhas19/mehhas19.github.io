@@ -49,7 +49,7 @@
   "footer.top": "Do góry ↑",
   "contact.copyLabel": "Kopiuj adres e-mail",
   "skills.data": "Analiza danych",
-  "demo.title": "Wypróbuj: inteligentne przejście",
+  "demo.title": "Inteligentne przejście",
   "demo.lead": "Naciśnij przycisk dla pieszych i zobacz, jak sygnalizacja zatrzymuje samochody. To symulacja w JavaScripcie inspirowana moim projektem na Arduino.",
   "demo.button": "Chcę przejść",
   "demo.idle": "Samochody jadą, pieszy czeka.",
@@ -60,5 +60,9 @@
   "demo.blink": "Zielone miga: dokończ przechodzenie.",
   "demo.clear": "Czerwone dla wszystkich: przejście się zwalnia.",
   "demo.ready": "Samochody szykują się do jazdy.",
-  "demo.go": "Samochody znowu jadą."
+  "demo.go": "Samochody znowu jadą.",
+  "demo.back": "← Strona główna",
+  "demo.home": "Mykhailo Fedysh — strona główna",
+  "demo.meta.title": "Inteligentne przejście — Mykhailo Fedysh",
+  "demo.meta.description": "Interaktywna symulacja inteligentnego przejścia dla pieszych w JavaScripcie."
 }

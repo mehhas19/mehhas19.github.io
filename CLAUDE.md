@@ -27,7 +27,9 @@ Vite + чистий HTML/CSS/JavaScript (ES-модулі). Без фреймво
   Картки — тільки через `createElement`/`textContent` (дані ззовні, захист від XSS).
 - **Анімації**: елементи з `data-reveal`; CSS ховає їх лише під класом `reveal-ready` на `<html>`,
   який ставить `reveal.js` (без JS або з reduced-motion контент видно одразу).
-- **Демо переходу** (`crossing.js`): скінченний автомат; `data-phase` на `#crossing` керує всім виглядом у CSS.
+- **Сторінки**: головна й `crossing/index.html` (вхід `src/crossing-page.js`); нову додавати у `vite.config.js` → `input`.
+  Title/description сторінки — ключі з префіксом `<html data-meta="...">`.
+- **Демо переходу** (`crossing.js`, лише на сторінці `crossing/`, відкривається з картки проєкту): скінченний автомат; `data-phase` на `#crossing` керує всім виглядом у CSS.
 - **Іконка та прев'ю**: `public/favicon.svg`, `apple-touch-icon.png`, `og.png` (1200×630, текст намальований у PNG).
 
 ## Правила коду

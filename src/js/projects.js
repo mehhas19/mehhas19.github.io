@@ -49,6 +49,7 @@ function render() {
         tags: p.tags,
         link: p.link,
         linkText: t('projects.view'),
+        clickable: Boolean(p.link),
       }),
     ),
     ...repos.map((r) =>
@@ -77,8 +78,10 @@ function localized(value, lang) {
 
 // Картку будуємо через createElement + textContent, а не innerHTML:
 // опис репозиторію приходить ззовні, і так він ніколи не виконається як HTML (захист від XSS).
-function createCard({ title, description, tags = [], link, linkText, homepage, updated }) {
-  const card = el('article', 'project-card');
+function createCard({ title, description, tags = [], link, linkText, homepage, updated, clickable }) {
+  // is-clickable: посилання розтягується на всю картку через CSS, тож у коді лишається
+  // одне звичайне <a>, зрозуміле клавіатурі та скрінрідеру
+  const card = el('article', clickable ? 'project-card is-clickable' : 'project-card');
 
   card.append(el('h3', 'project-title', title));
   card.append(el('p', 'project-desc', description));
