@@ -48,5 +48,17 @@
   "footer.built": "Built with Vite and vanilla JavaScript",
   "footer.top": "Back to top ↑",
   "contact.copyLabel": "Copy email",
-  "skills.data": "Data analysis"
+  "skills.data": "Data analysis",
+  "demo.title": "Try it: smart crossing",
+  "demo.lead": "Press the pedestrian button and watch the lights stop the traffic. This is a JavaScript simulation inspired by my Arduino project.",
+  "demo.button": "I want to cross",
+  "demo.idle": "Cars are moving, the pedestrian waits.",
+  "demo.wait": "Request received, please wait.",
+  "demo.yellow": "Cars are braking: yellow.",
+  "demo.allRed": "Red for everyone: safety pause.",
+  "demo.walk": "Green: the pedestrian is crossing.",
+  "demo.blink": "Flashing green: finish crossing.",
+  "demo.clear": "Red for everyone: the crossing is clearing.",
+  "demo.ready": "Cars are getting ready to go.",
+  "demo.go": "Cars are moving again."
 }

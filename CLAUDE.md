@@ -11,7 +11,7 @@ Vite + чистий HTML/CSS/JavaScript (ES-модулі). Без фреймво
 
 ## Структура
 - `index.html` — розмітка всіх секцій
-- `src/main.js` — точка входу; `src/js/` — модулі (theme, menu, i18n, github, projects, contact, reveal)
+- `src/main.js` — точка входу; `src/js/` — модулі (theme, menu, i18n, github, projects, crossing, contact, reveal)
 - `src/css/` — variables → base → layout → components
 - `src/locales/` — переклади `uk.json`, `pl.json`, `en.json`
 - `public/projects.json` — ручні проєкти (не з GitHub); показуються завжди, першими
@@ -27,6 +27,7 @@ Vite + чистий HTML/CSS/JavaScript (ES-модулі). Без фреймво
   Картки — тільки через `createElement`/`textContent` (дані ззовні, захист від XSS).
 - **Анімації**: елементи з `data-reveal`; CSS ховає їх лише під класом `reveal-ready` на `<html>`,
   який ставить `reveal.js` (без JS або з reduced-motion контент видно одразу).
+- **Демо переходу** (`crossing.js`): скінченний автомат; `data-phase` на `#crossing` керує всім виглядом у CSS.
 - **Іконка та прев'ю**: `public/favicon.svg`, `apple-touch-icon.png`, `og.png` (1200×630, текст намальований у PNG).
 
 ## Правила коду

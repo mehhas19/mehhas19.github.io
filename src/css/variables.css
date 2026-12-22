@@ -23,6 +23,17 @@
   --container: 70rem;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --duration: 0.5s;
+
+  /* Демо світлофора: справжні кольори сигналів, однакові в обох темах */
+  --signal-red: #ff4d4f;
+  --signal-yellow: #ffc53d;
+  --signal-green: #3ddc84;
+  --signal-off: #3a4156;
+  --signal-box: #0b0f1c;
+  --road: #2b3247;
+  --road-paint: #e8eaf3;
+  --car: #9b87ff;
+  --walker: #ffa94d;
 }
 
 /* Темна тема (за замовчуванням) */

@@ -405,3 +405,76 @@
   opacity: 1;
   transform: none;
 }
+
+/* ===== Демо: перехід. Вигляд повністю визначає data-phase (див. src/js/crossing.js) ===== */
+.crossing {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.crossing-scene { width: 100%; max-width: 34rem; margin-inline: auto; border-radius: var(--radius); }
+
+.road { fill: var(--road); }
+.road-line { stroke: var(--road-paint); stroke-width: 2; stroke-dasharray: 14 12; opacity: 0.5; }
+.road-stop { stroke: var(--road-paint); stroke-width: 4; }
+.road-zebra { fill: var(--road-paint); }
+.signal-box { fill: var(--signal-box); stroke: var(--border); }
+.car-body { fill: var(--car); }
+.car-glass { fill: var(--signal-box); }
+/* Темний контур відділяє пішохода і від дороги, і від білої зебри */
+.walker { fill: var(--walker); stroke: var(--signal-box); stroke-width: 2; }
+
+.lamp { fill: var(--signal-off); transition: fill 0.2s; }
+:is([data-phase='idle'], [data-phase='wait'], [data-phase='go']) .signal-car .lamp-green { fill: var(--signal-green); }
+:is([data-phase='yellow'], [data-phase='ready']) .signal-car .lamp-yellow { fill: var(--signal-yellow); }
+:is([data-phase='allRed'], [data-phase='walk'], [data-phase='blink'], [data-phase='clear'], [data-phase='ready']) .signal-car .lamp-red { fill: var(--signal-red); }
+.signal-ped .lamp-red { fill: var(--signal-red); }
+:is([data-phase='walk'], [data-phase='blink']) .signal-ped .lamp-red { fill: var(--signal-off); }
+:is([data-phase='walk'], [data-phase='blink']) .signal-ped .lamp-green { fill: var(--signal-green); }
+[data-phase='blink'] .signal-ped .lamp-green { animation: lamp-blink 1s steps(1) infinite; }
+@keyframes lamp-blink { 50% { fill: var(--signal-off); } }
+
+/* Авто: за кадром → під'їжджає на жовте → стоїть → їде далі */
+.car { transform: translateX(-70px); }
+:is([data-phase='yellow'], [data-phase='allRed'], [data-phase='walk'], [data-phase='blink'], [data-phase='clear'], [data-phase='ready']) .car {
+  transform: translateX(94px);
+  transition: transform 1.8s ease-out;
+}
+[data-phase='go'] .car { transform: translateX(370px); transition: transform 1.8s ease-in; }
+
+/* Пішохід переходить за час walk + blink, потім непомітно повертається на старт */
+:is([data-phase='walk'], [data-phase='blink'], [data-phase='clear'], [data-phase='ready'], [data-phase='go']) .walker {
+  transform: translateY(-186px);
+  transition: transform 7.5s linear;
+}
+
+.crossing-panel { text-align: center; }
+.crossing-status { margin: 0; min-height: 3.3em; font-weight: 600; }
+.crossing-countdown {
+  margin: 0 0 var(--space-4);
+  height: 1.2em;
+  font: 700 2.5rem/1.2 var(--font-heading);
+  color: var(--accent);
+}
+.btn { cursor: pointer; font-family: inherit; font-size: 1rem; }
+.btn[aria-disabled='true'] {
+  background: var(--surface);
+  color: var(--text-muted);
+  border-color: var(--border);
+  cursor: not-allowed;
+  transform: none;
+  filter: none;
+}
+
+@media (min-width: 48rem) {
+  .crossing { grid-template-columns: 3fr 2fr; align-items: center; }
+}
+
+/* Без анімацій лампа не блимає зовсім: інакше загальне правило
+   з base.css зробило б блимання надто швидким */
+@media (prefers-reduced-motion: reduce) {
+  [data-phase='blink'] .signal-ped .lamp-green { animation: none; }
+}

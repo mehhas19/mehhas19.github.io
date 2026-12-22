@@ -48,5 +48,17 @@
   "footer.built": "Zrobione w Vite i czystym JavaScripcie",
   "footer.top": "Do góry ↑",
   "contact.copyLabel": "Kopiuj adres e-mail",
-  "skills.data": "Analiza danych"
+  "skills.data": "Analiza danych",
+  "demo.title": "Wypróbuj: inteligentne przejście",
+  "demo.lead": "Naciśnij przycisk dla pieszych i zobacz, jak sygnalizacja zatrzymuje samochody. To symulacja w JavaScripcie inspirowana moim projektem na Arduino.",
+  "demo.button": "Chcę przejść",
+  "demo.idle": "Samochody jadą, pieszy czeka.",
+  "demo.wait": "Zgłoszenie przyjęte, poczekaj.",
+  "demo.yellow": "Samochody hamują: żółte.",
+  "demo.allRed": "Czerwone dla wszystkich: chwila na bezpieczeństwo.",
+  "demo.walk": "Zielone: pieszy idzie.",
+  "demo.blink": "Zielone miga: dokończ przechodzenie.",
+  "demo.clear": "Czerwone dla wszystkich: przejście się zwalnia.",
+  "demo.ready": "Samochody szykują się do jazdy.",
+  "demo.go": "Samochody znowu jadą."
 }
